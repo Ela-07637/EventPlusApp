@@ -11,6 +11,7 @@ The project aims to:
 - Automatically assign suitable venues and event packages based on the number of guests and target budget.Calculate estimated expenses, projected profit or loss, and profit margin.
 - Display confirmed bookings and provide a financial analytics dashboard showing the total scheduled events, expected guests, and projected net margin. 
 # 4. Target Users
-# Target User	| # How They Will Use the System
-# EVENT PLANNER / ORGANIZER |	Use the application to create event bookings, enter event details, select the number of guests, and monitor estimated expenses and projected profit.
-# EVENT ADMINISTRATOR	| Use the system to manage booking information, review scheduled events, and monitor the overall financial performance of registered events.
+| Target User	| How They Will Use the System|
+|--|--|
+| EVENT PLANNER / ORGANIZER |	Use the application to create event bookings, enter event details, select the number of guests, and monitor estimated expenses and projected profit. |
+| EVENT ADMINISTRATOR	| Use the system to manage booking information, review scheduled events, and monitor the overall financial performance of registered events.|
