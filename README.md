@@ -79,3 +79,19 @@ Possible improvements for future versions include:
 * Adding automated email or SMS notifications for booking confirmations, digital receipts, and event reminders.
 * Implementing synchronization with external calendar platforms like Google Calendar, Apple Calendar, and Microsoft Outlook.
 * Adding a visual venue gallery, virtual tour, or interactive layout selector[cite: 10].
+
+# 14. Project Contributors
+Developed by:
+VERTEX
+
+Team Members:
+
+Abdon, Princess Ela M.
+Berana, Aira Gabriell A.
+Digno, Mary Grace Q.
+Malabanan, Jodelle Lyka D.
+Project: EventPlus: Your Ultimate Event Planning and Financial Management System
+
+Course/Subject: Object Oriented Programming - 101
+
+Academic Year: 2026-2027
