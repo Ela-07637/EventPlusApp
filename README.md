@@ -15,3 +15,9 @@ The project aims to:
 |--|--|
 | EVENT PLANNER / ORGANIZER |	Use the application to create event bookings, enter event details, select the number of guests, and monitor estimated expenses and projected profit. |
 | EVENT ADMINISTRATOR	| Use the system to manage booking information, review scheduled events, and monitor the overall financial performance of registered events.|
+# 5. Proposed Features
+- Event Planning and Booking: Allows users to enter customer information, event details, event type, budget, date, time, and duration.
+- Automatic Venue and Package Assignment: Automatically assigns a suitable venue based on the number of guests and recommends an event package based on the target budget.
+- Live Booking Summary: Displays updated event information, selected venue, package, estimated expenses, and projected profit or loss while filling out the booking form.
+- Scheduled Events Management: Records confirmed bookings in a table with their event ID, event title, customer name, date, number of guests, package, and financial information.
+- Financial Analytics Dashboard: Displays the total number of scheduled events, total expected guests, and combined projected net margin.
