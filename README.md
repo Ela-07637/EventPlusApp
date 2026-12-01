@@ -91,7 +91,7 @@ VERTEX
 - Digno, Mary Grace Q.
 - Malabanan, Jodelle Lyka D.
   
-**Project: **EventPlus: Your Ultimate Event Planning and Financial Management System
+**Project:** EventPlus: Your Ultimate Event Planning and Financial Management System
 
 **Course/Subject:** Object Oriented Programming - 101
 
