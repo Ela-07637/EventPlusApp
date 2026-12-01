@@ -86,10 +86,10 @@ VERTEX
 
 Team Members:
 
-Abdon, Princess Ela M.
-Berana, Aira Gabriell A.
-Digno, Mary Grace Q.
-Malabanan, Jodelle Lyka D.
+- Abdon, Princess Ela M.
+- Berana, Aira Gabriell A.
+- Digno, Mary Grace Q.
+- Malabanan, Jodelle Lyka D.
 Project: EventPlus: Your Ultimate Event Planning and Financial Management System
 
 Course/Subject: Object Oriented Programming - 101
