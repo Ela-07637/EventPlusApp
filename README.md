@@ -81,17 +81,18 @@ Possible improvements for future versions include:
 * Adding a visual venue gallery, virtual tour, or interactive layout selector[cite: 10].
 
 # 14. Project Contributors
-Developed by:
+**Developed by:**
 VERTEX
 
-Team Members:
+**Team Members:**
 
 - Abdon, Princess Ela M.
 - Berana, Aira Gabriell A.
 - Digno, Mary Grace Q.
 - Malabanan, Jodelle Lyka D.
-Project: EventPlus: Your Ultimate Event Planning and Financial Management System
+  
+**Project: **EventPlus: Your Ultimate Event Planning and Financial Management System
 
-Course/Subject: Object Oriented Programming - 101
+**Course/Subject:** Object Oriented Programming - 101
 
-Academic Year: 2026-2027
+**Academic Year:** 2026-2027
