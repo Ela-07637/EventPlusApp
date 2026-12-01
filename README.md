@@ -42,11 +42,10 @@ The project uses the following technologies:
 # 8. Team Members and Roles
 | Team Member | Assigned Role |
 | :--- | :--- |
-| **Malabanan, Jodelle Lyka D.** | Project Leader |
-| **Abdon, Princess Ela** | Project Member |
-| **Beraña, Aira Gabriell** | Project Member |
-| **Digno, Mary Grace** | Project Member |
-[cite: 3]
+| Malabanan, Jodelle Lyka D. | Project Leader |
+| Abdon, Princess Ela | Project Member |
+| Beraña, Aira Gabriell | Project Member |
+| Digno, Mary Grace | Project Member |
 
 ## 9. OOP Concepts Demonstrated
 The application is written in Java and applies object-oriented programming principles across classes such as `EventPlusApp`, `Event`, `Venue`, and `EventBooking`[cite: 5, 7].
